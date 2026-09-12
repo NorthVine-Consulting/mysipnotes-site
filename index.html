@@ -53,11 +53,16 @@
     .nav-brand-name em { font-style: normal; color: #8b6220; }
     .nav-links { display: flex; align-items: center; gap: 34px; }
     .nav-links a { text-decoration: none; color: #5c4a3d; font-size: 15px; font-weight: 500; }
-    .nav-links a.nav-cta {
+    .nav-actions { display: flex; align-items: center; gap: 16px; }
+    .nav-cta {
       text-decoration: none; white-space: nowrap;
       background: #720e07; color: #fbf3e6;
       font-size: 15px; font-weight: 600;
       padding: 10px 20px; border-radius: 999px;
+    }
+    .nav-toggle {
+      display: none; background: none; border: none; padding: 6px;
+      margin: -6px; cursor: pointer;
     }
 
     /* === HERO === */
@@ -163,25 +168,15 @@
       color: #45050c; margin: 0;
     }
 
-    /* === STRIP === */
-    .strip {
-      background: #45050c; padding: 30px 48px;
-      border-top: 1px solid rgba(238,207,109,.12);
-    }
-    .strip-inner {
-      max-width: 1100px; margin: 0 auto;
+    /* === SECTION DIVIDER === */
+    .section-divider {
       display: flex; align-items: center; justify-content: center;
-      gap: 44px; flex-wrap: wrap; text-align: center;
+      gap: 24px; padding: 0 48px 32px; background: #faf6ee;
     }
-    .strip-phrase {
-      font-family: "Cormorant Garamond", serif;
-      font-weight: 600; font-size: 24px; color: #eecf6d;
-    }
-    .strip-phrase--light { color: #f3e7c4; }
-    .strip-dot { color: #6e3a30; }
+    .section-divider-line { width: 72px; height: 1px; background: rgba(69,5,12,.15); }
 
     /* === HOW IT WORKS === */
-    .how { padding: 100px 48px; background: #faf6ee; }
+    .how { padding: 56px 48px 100px; background: #faf6ee; }
     .how-header { text-align: center; margin-bottom: 64px; }
     .how-header p { font-size: 17px; line-height: 1.62; color: #6f5a4b; max-width: 640px; margin: 18px auto 0; }
     .section-label {
@@ -314,8 +309,16 @@
 
     /* === RESPONSIVE === */
     @media (max-width: 960px) {
-      .nav { padding: 14px 24px; }
-      .nav-links a:not(.nav-cta) { display: none; }
+      .nav { padding: 14px 24px; position: relative; }
+      .nav-toggle { display: flex; }
+      .nav-links {
+        display: none; position: absolute; top: 100%; left: 0; right: 0;
+        flex-direction: column; align-items: flex-start; gap: 2px;
+        background: #faf6ee; border-bottom: 1px solid #ece1cc;
+        padding: 8px 24px 20px;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { width: 100%; padding: 10px 0; }
 
       .hero { padding: 56px 24px 64px; }
       .hero-inner { grid-template-columns: 1fr; }
@@ -324,9 +327,6 @@
 
       .intro { padding: 64px 24px; }
       .intro p { font-size: 24px; }
-
-      .strip { padding: 24px; }
-      .strip-inner { gap: 20px; }
 
       .how { padding: 72px 24px; }
 
@@ -349,7 +349,6 @@
       .section-title { font-size: 36px; }
       .hero-btns { flex-direction: column; }
       .cta-btns { flex-direction: column; align-items: center; }
-      .strip-phrase { font-size: 20px; }
     }
   </style>
 </head>
@@ -381,11 +380,21 @@
         </g>
       </svg>
     </a>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
       <a href="#how">What it stores</a>
       <a href="#features">Features</a>
       <a href="#pricing">Pricing</a>
+      <a href="https://blog.mysipnotes.com/">Blog</a>
+    </div>
+    <div class="nav-actions">
       <a href="#get" class="nav-cta">Get the app</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#45050c" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
     </div>
   </nav>
 
@@ -516,16 +525,23 @@
     </div>
   </section>
 
-  <!-- STRIP -->
-  <section class="strip">
-    <div class="strip-inner">
-      <span class="strip-phrase">Not a marketplace.</span>
-      <span class="strip-dot">·</span>
-      <span class="strip-phrase">Not a feed.</span>
-      <span class="strip-dot">·</span>
-      <span class="strip-phrase strip-phrase--light">Just your wines, kept close.</span>
-    </div>
-  </section>
+  <!-- DIVIDER -->
+  <div class="section-divider">
+    <span class="section-divider-line"></span>
+    <svg viewBox="20 15 80 90" width="32" height="36" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <clipPath id="divider-glass-clip">
+          <path d="M43 27 C 38 50, 46 65, 60 67 C 74 65, 82 50, 77 27 Z"></path>
+        </clipPath>
+      </defs>
+      <path d="M28 40 Q60 51 92 29 L92 82 L28 82 Z" fill="#720e07" clip-path="url(#divider-glass-clip)"></path>
+      <path d="M38 22 C 33 50, 42 70, 60 72 C 78 70, 87 50, 82 22" fill="none" stroke="#45050c" stroke-width="6"
+        stroke-linejoin="round" stroke-linecap="round"></path>
+      <path d="M60 72 V98" stroke="#45050c" stroke-width="6" stroke-linecap="round"></path>
+      <path d="M44 100 H76" stroke="#45050c" stroke-width="6" stroke-linecap="round"></path>
+    </svg>
+    <span class="section-divider-line"></span>
+  </div>
 
   <!-- WHAT MYSIPNOTES STORES -->
   <section class="how" id="how">
@@ -701,11 +717,28 @@
         <a href="#how">What it stores</a>
         <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
+        <a href="https://blog.mysipnotes.com/">Blog</a>
         <a href="./privacy-policy.html">Privacy</a>
       </div>
       <div class="footer-copy">© 2026 mysipnotes · Made for the curious palate</div>
     </div>
   </footer>
 
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    navLinks.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
 </body>
 </html>
