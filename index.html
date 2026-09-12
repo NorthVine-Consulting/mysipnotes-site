@@ -203,19 +203,17 @@
     .photo-first p { font-size: 17px; line-height: 1.62; color: #5c4a3d; margin: 0 0 24px; }
     .label-gallery { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
     .label-tile {
-      aspect-ratio: 3/4; border-radius: 14px;
+      aspect-ratio: 3/4; border-radius: 14px; overflow: hidden;
       box-shadow: 0 10px 24px rgba(69,5,12,.16);
-      display: flex; align-items: center; justify-content: center;
+      background: #45050c;
     }
-    .label-tile--r1 { background: linear-gradient(165deg, #7a1410, #45050c); transform: rotate(-2deg); }
-    .label-tile--au { background: linear-gradient(165deg, #c0913a, #8b6220); margin-top: 18px; }
-    .label-tile--ro { background: linear-gradient(165deg, #6b1530, #420a1c); transform: rotate(2deg); }
-    .label-tile--gr { background: linear-gradient(165deg, #3a5a2a, #24380f); transform: rotate(2deg); }
-    .label-tile--r2 { background: linear-gradient(165deg, #8a2c12, #4f1407); margin-top: 18px; }
-    .label-tile--r3 { background: linear-gradient(165deg, #5c0f0a, #2a0307); transform: rotate(-2deg); }
-    .label-dot { width: 30px; height: 30px; border-radius: 50%; border: 2px solid #eecf6d; }
-    .label-tile--au .label-dot { border-color: #45050c; }
-    .label-tile--r3 .label-dot { border-color: #d5ac4e; }
+    .label-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .label-tile--r1 { transform: rotate(-2deg); }
+    .label-tile--au { margin-top: 18px; }
+    .label-tile--ro { transform: rotate(2deg); }
+    .label-tile--gr { transform: rotate(2deg); }
+    .label-tile--r2 { margin-top: 18px; }
+    .label-tile--r3 { transform: rotate(-2deg); }
 
     /* === FEATURE GRID (reused inside "how" section) === */
     .feature-grid { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(2,1fr); gap: 22px; }
@@ -610,12 +608,12 @@
         <p>Standing in a wine shop trying to remember if you liked that Chablis? The photo grid makes your collection easy to browse. You can also search by name, winery, varietal, region, vintage, or tasting notes</p>
       </div>
       <div class="label-gallery">
-        <div class="label-tile label-tile--r1"><div class="label-dot"></div></div>
-        <div class="label-tile label-tile--au"><div class="label-dot"></div></div>
-        <div class="label-tile label-tile--ro"><div class="label-dot"></div></div>
-        <div class="label-tile label-tile--gr"><div class="label-dot"></div></div>
-        <div class="label-tile label-tile--r2"><div class="label-dot"></div></div>
-        <div class="label-tile label-tile--r3"><div class="label-dot"></div></div>
+        <div class="label-tile label-tile--r1"><img src="images/labels/saint-romain.jpg" alt="Saint-Romain Vieilles Vignes wine label"></div>
+        <div class="label-tile label-tile--au"><img src="images/labels/lornet.jpg" alt="Frederic Lornet Cremant du Jura wine label"></div>
+        <div class="label-tile label-tile--ro"><img src="images/labels/macan.jpg" alt="Macán Clásico Rioja wine label"></div>
+        <div class="label-tile label-tile--gr"><img src="images/labels/coulee.jpg" alt="Clos de la Coulée de Serrant wine label"></div>
+        <div class="label-tile label-tile--r2"><img src="images/labels/vanduzer.jpg" alt="Van Duzer Corridor AVA wine label"></div>
+        <div class="label-tile label-tile--r3"><img src="images/labels/variant.jpg" alt="Variant red blend wine label"></div>
       </div>
     </div>
   </section>
