@@ -130,34 +130,10 @@
       padding: 0 22px 6px; font-size: 13px; font-weight: 600; color: #2b1410;
     }
     .phone-status-icons { display: flex; gap: 5px; align-items: center; font-size: 11px; }
-    .phone-body { padding: 56px 18px 12px; }
-    .phone-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
-    .phone-title { font-family: "Cormorant Garamond", serif; font-size: 30px; font-weight: 700; color: #45050c; white-space: nowrap; }
-    .phone-add {
-      width: 34px; height: 34px; border-radius: 50%; background: #720e07;
-      display: flex; align-items: center; justify-content: center;
-      color: #fbf3e6; font-size: 22px; font-weight: 400; line-height: 1;
+    .phone-screenshot {
+      position: absolute; top: 50px; left: 0; right: 0; bottom: 0;
+      width: 100%; height: calc(100% - 50px); object-fit: cover; object-position: top;
     }
-    .phone-count { font-size: 12px; color: #9c8a7c; margin-bottom: 14px; }
-    .phone-search {
-      background: #f0e9da; border-radius: 10px; height: 34px;
-      display: flex; align-items: center; padding: 0 12px; gap: 8px; margin-bottom: 16px;
-    }
-    .phone-search-text { font-size: 13px; color: #9c8a7c; }
-    .phone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .wine-card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 8px rgba(69,5,12,.08); }
-    .wine-card-art {
-      height: 116px; display: flex; align-items: center; justify-content: center;
-    }
-    .wine-card-art--red  { background: linear-gradient(160deg, #7a1410, #45050c); }
-    .wine-card-art--gold { background: linear-gradient(160deg, #c0913a, #8b6220); }
-    .wine-card-art--rose { background: linear-gradient(160deg, #6b1530, #420a1c); }
-    .wine-card-art--green { background: linear-gradient(160deg, #3a5a2a, #24380f); }
-    .wine-card-body { padding: 9px 10px 11px; }
-    .wine-card-name { font-size: 12.5px; font-weight: 600; color: #2b1410; line-height: 1.2; }
-    .wine-card-meta { font-size: 10.5px; color: #9c8a7c; margin-top: 2px; }
-    .wine-card-stars { font-size: 11px; color: #d5ac4e; margin-top: 4px; }
-    .wine-card-stars .dim { color: #e7ddcc; }
 
     /* === INTRO === */
     .intro { padding: 88px 48px; background: #faf6ee; text-align: center; }
@@ -432,83 +408,7 @@
                 <span>9:41</span>
                 <span class="phone-status-icons"><span>●●●</span><span>100%</span></span>
               </div>
-              <div class="phone-body">
-                <div class="phone-header">
-                  <span class="phone-title">My Wines</span>
-                  <span class="phone-add">+</span>
-                </div>
-                <div class="phone-count">62 of 100 bottles</div>
-                <div class="phone-search">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c8a7c" stroke-width="2.4"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4-4" stroke-linecap="round"></path></svg>
-                  <span class="phone-search-text">Search your cellar</span>
-                </div>
-                <div class="phone-grid">
-                  <div class="wine-card">
-                    <div class="wine-card-art wine-card-art--red">
-                      <svg width="42" height="42" viewBox="0 0 120 120" fill="none">
-                        <defs><clipPath id="p1"><path d="M43 27 C 38 50, 46 65, 60 67 C 74 65, 82 50, 77 27 Z"></path></clipPath></defs>
-                        <path d="M28 40 Q60 51 92 29 L92 82 L28 82 Z" fill="#d5ac4e" clip-path="url(#p1)"></path>
-                        <path d="M38 22 C 33 50, 42 70, 60 72 C 78 70, 87 50, 82 22" fill="none" stroke="#f3e7c4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path>
-                        <path d="M60 72 V98" stroke="#f3e7c4" stroke-width="6" stroke-linecap="round"></path>
-                        <path d="M44 100 H76" stroke="#f3e7c4" stroke-width="6" stroke-linecap="round"></path>
-                      </svg>
-                    </div>
-                    <div class="wine-card-body">
-                      <div class="wine-card-name">Château Margaux</div>
-                      <div class="wine-card-meta">2018 · Bordeaux</div>
-                      <div class="wine-card-stars">★★★★★</div>
-                    </div>
-                  </div>
-                  <div class="wine-card">
-                    <div class="wine-card-art wine-card-art--gold">
-                      <svg width="42" height="42" viewBox="0 0 120 120" fill="none">
-                        <defs><clipPath id="p2"><path d="M43 27 C 38 50, 46 65, 60 67 C 74 65, 82 50, 77 27 Z"></path></clipPath></defs>
-                        <path d="M28 40 Q60 51 92 29 L92 82 L28 82 Z" fill="#45050c" clip-path="url(#p2)"></path>
-                        <path d="M38 22 C 33 50, 42 70, 60 72 C 78 70, 87 50, 82 22" fill="none" stroke="#fff7e6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path>
-                        <path d="M60 72 V98" stroke="#fff7e6" stroke-width="6" stroke-linecap="round"></path>
-                        <path d="M44 100 H76" stroke="#fff7e6" stroke-width="6" stroke-linecap="round"></path>
-                      </svg>
-                    </div>
-                    <div class="wine-card-body">
-                      <div class="wine-card-name">Cloudy Bay</div>
-                      <div class="wine-card-meta">2022 · Marlborough</div>
-                      <div class="wine-card-stars">★★★★<span class="dim">★</span></div>
-                    </div>
-                  </div>
-                  <div class="wine-card">
-                    <div class="wine-card-art wine-card-art--rose">
-                      <svg width="42" height="42" viewBox="0 0 120 120" fill="none">
-                        <defs><clipPath id="p3"><path d="M43 27 C 38 50, 46 65, 60 67 C 74 65, 82 50, 77 27 Z"></path></clipPath></defs>
-                        <path d="M28 40 Q60 51 92 29 L92 82 L28 82 Z" fill="#eecf6d" clip-path="url(#p3)"></path>
-                        <path d="M38 22 C 33 50, 42 70, 60 72 C 78 70, 87 50, 82 22" fill="none" stroke="#f3e7c4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path>
-                        <path d="M60 72 V98" stroke="#f3e7c4" stroke-width="6" stroke-linecap="round"></path>
-                        <path d="M44 100 H76" stroke="#f3e7c4" stroke-width="6" stroke-linecap="round"></path>
-                      </svg>
-                    </div>
-                    <div class="wine-card-body">
-                      <div class="wine-card-name">Whispering Angel</div>
-                      <div class="wine-card-meta">2021 · Provence</div>
-                      <div class="wine-card-stars">★★★★<span class="dim">★</span></div>
-                    </div>
-                  </div>
-                  <div class="wine-card">
-                    <div class="wine-card-art wine-card-art--green">
-                      <svg width="42" height="42" viewBox="0 0 120 120" fill="none">
-                        <defs><clipPath id="p4"><path d="M43 27 C 38 50, 46 65, 60 67 C 74 65, 82 50, 77 27 Z"></path></clipPath></defs>
-                        <path d="M28 40 Q60 51 92 29 L92 82 L28 82 Z" fill="#d5ac4e" clip-path="url(#p4)"></path>
-                        <path d="M38 22 C 33 50, 42 70, 60 72 C 78 70, 87 50, 82 22" fill="none" stroke="#f3e7c4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path>
-                        <path d="M60 72 V98" stroke="#f3e7c4" stroke-width="6" stroke-linecap="round"></path>
-                        <path d="M44 100 H76" stroke="#f3e7c4" stroke-width="6" stroke-linecap="round"></path>
-                      </svg>
-                    </div>
-                    <div class="wine-card-body">
-                      <div class="wine-card-name">Cakebread Cellars</div>
-                      <div class="wine-card-meta">2019 · Napa Valley</div>
-                      <div class="wine-card-stars">★★★★★</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <img class="phone-screenshot" src="images/hero-screen.jpg" alt="mysipnotes home screen showing My Wine List, Add a Wine, Favorites, Wine Map, and Profile">
             </div>
           </div>
         </div>
