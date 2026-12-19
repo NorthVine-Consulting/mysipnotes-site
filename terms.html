@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Terms of Service — mysipnotes</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      @font-face {
+        font-family: "Cormorant Garamond";
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("assets/512c82ba.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Cormorant Garamond";
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("assets/80151509.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Hanken Grotesk";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("assets/8a0215e0.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Hanken Grotesk";
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("assets/8a0215e0.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Hanken Grotesk";
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("assets/8a0215e0.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+
+      body {
+        margin: 0;
+        font-family: "Hanken Grotesk", sans-serif;
+        color: #2b1410;
+        background: #faf6ee;
+        overflow-x: hidden;
+      }
+
+      /* ── NAV ── */
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 20px;
+        background: rgba(250, 246, 238, 0.92);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid #ece1cc;
+      }
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+      .nav-logo-text {
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        color: #45050c;
+      }
+      .nav-logo-text span { color: #8b6220; }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+      .nav-links a {
+        text-decoration: none;
+        color: #5c4a3d;
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      @media (min-width: 640px) {
+        .nav { padding: 18px 48px; background: rgba(250, 246, 238, 0.82); }
+        .nav-logo-text { font-size: 22px; }
+        .nav-links { gap: 34px; }
+        .nav-links a { font-size: 15px; }
+      }
+
+      /* ── HERO ── */
+      .hero {
+        background: radial-gradient(120% 100% at 80% 0%, #5c0f0a 0%, #45050c 48%, #2a0307 100%);
+        padding: 44px 20px 52px;
+      }
+      .hero-inner { max-width: 760px; margin: 0 auto; }
+      .hero h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 600;
+        font-size: 38px;
+        line-height: 1.05;
+        letter-spacing: -0.01em;
+        color: #fbf3e6;
+        margin: 0 0 12px;
+      }
+      .hero-date {
+        font-size: 14px;
+        color: #c9a99a;
+        margin: 0;
+      }
+      .hero-date strong { color: #e6cdbf; font-weight: 500; }
+
+      @media (min-width: 640px) {
+        .hero { padding: 64px 48px 72px; }
+        .hero h1 { font-size: 52px; }
+        .hero-date { font-size: 15px; }
+      }
+
+      /* ── CONTENT ── */
+      .content {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 40px 20px 72px;
+      }
+
+      @media (min-width: 640px) {
+        .content { padding: 60px 40px 96px; }
+      }
+
+      /* ── TYPOGRAPHY ── */
+      .content p {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #5c4a3d;
+        margin: 0 0 16px;
+      }
+      .content p:last-child { margin-bottom: 0; }
+      .content p.caps { text-transform: uppercase; font-size: 15px; }
+
+      .content h2 {
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 1.1;
+        letter-spacing: -0.01em;
+        color: #45050c;
+        margin: 48px 0 14px;
+        padding-top: 48px;
+        border-top: 1px solid #e7ddcc;
+      }
+      .content h2:first-child,
+      .intro + h2 { border-top: none; padding-top: 0; margin-top: 0; }
+
+      .content h3 {
+        font-size: 17px;
+        font-weight: 600;
+        color: #2b1410;
+        margin: 32px 0 10px;
+      }
+
+      @media (min-width: 640px) {
+        .content p { font-size: 17px; }
+        .content h2 { font-size: 34px; }
+        .content h3 { font-size: 18px; }
+      }
+
+      /* ── INTRO BLURB ── */
+      .intro { margin-bottom: 40px; }
+
+      /* ── LISTS ── */
+      .content ul {
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .content ul li {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        font-size: 15px;
+        line-height: 1.65;
+        color: #5c4a3d;
+      }
+      .content ul li .bullet {
+        color: #720e07;
+        font-weight: 700;
+        flex-shrink: 0;
+        margin-top: 1px;
+      }
+      .content ul li strong { color: #2b1410; }
+
+      @media (min-width: 640px) {
+        .content ul li { font-size: 16px; }
+      }
+
+      /* ── LINKS ── */
+      .content a {
+        color: #720e07;
+        text-decoration: none;
+        font-weight: 500;
+      }
+      .content strong { color: #2b1410; }
+
+      /* ── CALLOUT ── */
+      .callout {
+        background: #fff;
+        border: 1px solid #f0e7d6;
+        border-left: 4px solid #720e07;
+        border-radius: 12px;
+        padding: 18px 20px;
+        margin: 24px 0;
+      }
+      .callout p {
+        font-size: 15px;
+        font-weight: 500;
+        color: #2b1410;
+        margin: 0;
+      }
+
+      @media (min-width: 640px) {
+        .callout { padding: 22px 26px; }
+        .callout p { font-size: 16px; }
+      }
+
+      /* ── TABLE ── */
+      .table-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin: 16px 0 20px;
+        border-radius: 12px;
+        border: 1px solid #f0e7d6;
+      }
+      .table-wrap table {
+        width: 100%;
+        min-width: 480px;
+        border-collapse: collapse;
+        font-size: 14px;
+      }
+      .table-wrap thead tr { background: #f3ead9; }
+      .table-wrap th {
+        text-align: left;
+        padding: 12px 16px;
+        color: #45050c;
+        font-weight: 600;
+        border-bottom: 1px solid #e7ddcc;
+        white-space: nowrap;
+      }
+      .table-wrap td {
+        padding: 12px 16px;
+        color: #5c4a3d;
+        vertical-align: top;
+        border-bottom: 1px solid #f0e7d6;
+        line-height: 1.55;
+      }
+      .table-wrap tr:last-child td { border-bottom: none; }
+      .table-wrap tbody tr:nth-child(odd) { background: #fff; }
+      .table-wrap tbody tr:nth-child(even) { background: #faf6ee; }
+      .table-wrap td strong { color: #2b1410; }
+
+      @media (min-width: 640px) {
+        .table-wrap table { font-size: 15px; }
+        .table-wrap th, .table-wrap td { padding: 14px 18px; }
+      }
+
+      /* ── DIVIDER ── */
+      .divider {
+        height: 1px;
+        background: #e7ddcc;
+        margin: 48px 0 28px;
+      }
+
+      /* ── AGREEMENT ── */
+      .agreement {
+        font-size: 14px;
+        color: #9c8a7c;
+        text-align: center;
+        margin: 0;
+      }
+
+      /* ── FOOTER ── */
+      .footer {
+        background: #2a0307;
+        padding: 40px 20px;
+        color: #c9a99a;
+      }
+      .footer-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        text-align: center;
+      }
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .footer-logo-text {
+        font-size: 18px;
+        font-weight: 600;
+        color: #f3e7c4;
+      }
+      .footer-logo-text span { color: #d5ac4e; }
+      .footer-links {
+        display: flex;
+        gap: 24px;
+        font-size: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .footer-links a { color: #c9a99a; text-decoration: none; }
+      .footer-copy { font-size: 13px; color: #7a4a3e; }
+
+      @media (min-width: 640px) {
+        .footer { padding: 52px 48px; }
+        .footer-inner {
+          flex-direction: row;
+          justify-content: space-between;
+          text-align: left;
+          align-items: center;
+        }
+        .footer-links { justify-content: flex-start; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- NAV -->
+    <nav class="nav">
+      <a href="https://mysipnotes.com" class="nav-logo">
+        <svg width="32" height="32" viewBox="0 0 120 120" fill="none">
+          <defs>
+            <clipPath id="navc">
+              <path d="M43 27 C 38 50, 46 65, 60 67 C 74 65, 82 50, 77 27 Z"></path>
+            </clipPath>
+          </defs>
+          <path d="M28 40 Q60 51 92 29 L92 82 L28 82 Z" fill="#720e07" clip-path="url(#navc)"></path>
+          <path d="M38 22 C 33 50, 42 70, 60 72 C 78 70, 87 50, 82 22" fill="none" stroke="#45050c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path>
+          <path d="M60 72 V98" stroke="#45050c" stroke-width="6" stroke-linecap="round"></path>
+          <path d="M44 100 H76" stroke="#45050c" stroke-width="6" stroke-linecap="round"></path>
+        </svg>
+        <span class="nav-logo-text">mysip<span>notes</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="https://blog.mysipnotes.com">Blog</a>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-inner">
+        <h1>Terms of Service</h1>
+        <p class="hero-date"><strong>Effective Date:</strong> December 19, 2026</p>
+      </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+      <div class="intro">
+        <p>These Terms of Service ("Terms") govern your use of the MySipNotes mobile app and related services (the "Service"), provided by NorthVine Consulting, LLC ("we", "us"). By creating an account or using the Service, you agree to these Terms. If you do not agree, do not use the Service.</p>
+      </div>
+
+      <h2>1. Eligibility</h2>
+      <p>MySipNotes is a wine journal. Wine is an age-restricted subject, so you must be at least 21 years old (or the legal drinking age where you live, if higher) to use the Service. You must be old enough to form a binding contract where you live.</p>
+
+      <h2>2. Your account</h2>
+      <ul>
+        <li><span class="bullet">•</span>You can sign up with email and password, Sign in with Apple, or Google Sign-In.</li>
+        <li><span class="bullet">•</span>Give accurate information and keep your login credentials secure. You are responsible for activity on your account.</li>
+        <li><span class="bullet">•</span>Tell us promptly at <a href="mailto:support@mysipnotes.com">support@mysipnotes.com</a> if you think your account has been accessed without permission.</li>
+        <li><span class="bullet">•</span>You can delete your account in the app. Deleting your account permanently removes your wines, notes, photos, and any share pages you created from our systems, subject to Section 11.</li>
+      </ul>
+
+      <h2>3. What the Service does</h2>
+      <p>MySipNotes lets you photograph wine labels, record tasting notes, rate and favorite wines, view where a wine comes from on a map, see vintage weather information, export your data, and share a wine with others by link.</p>
+      <p>Some features rely on third parties and automated processing:</p>
+      <ul>
+        <li><span class="bullet">•</span><strong>Label scanning</strong> reads text from your label photo using Google Cloud Vision and fills in wine details. Results can be incomplete or wrong. Check them before relying on them.</li>
+        <li><span class="bullet">•</span><strong>Vintage weather</strong> uses historical weather data from Open-Meteo. It is informational and is not a statement about wine quality.</li>
+        <li><span class="bullet">•</span><strong>Maps</strong> are provided through the map service on your device platform.</li>
+      </ul>
+      <p>We provide this information as a convenience. It is not professional advice of any kind.</p>
+
+      <h2>4. Your content</h2>
+      <p>You keep ownership of what you add: photos, tasting notes, ratings, and other entries ("Your Content").</p>
+      <p>You give us a limited, worldwide, non-exclusive license to host, store, process, reproduce, and display Your Content only as needed to operate and improve the Service for you, including backing it up, running label scans, and displaying it when you share it.</p>
+      <p>You are responsible for Your Content. Do not upload anything that:</p>
+      <ul>
+        <li><span class="bullet">•</span>you do not have the right to share, or that infringes someone else's rights;</li>
+        <li><span class="bullet">•</span>is unlawful, harassing, hateful, sexually explicit, or otherwise objectionable;</li>
+        <li><span class="bullet">•</span>contains other people's personal information without their permission;</li>
+        <li><span class="bullet">•</span>contains malware or is meant to disrupt the Service.</li>
+      </ul>
+      <p>We may remove content or suspend accounts that violate these Terms.</p>
+
+      <h2>5. Sharing a wine</h2>
+      <p>When you share a wine, we create a public link (on share.mysipnotes.com) showing a snapshot of that wine. <strong>Anyone who has the link can view it, and the snapshot may include the details, photos, and notes you chose to share.</strong> Only share links with people you trust, and do not include information you want to keep private. Sharing is your choice, and you are responsible for what you share. Treat a shared link like any other public web page: once someone has seen it, we cannot take back what they saw. Deleting your account also deletes the share pages you created. If someone has already added a shared wine to their own collection, that copy belongs to their account and is not affected. Other copies that people have saved or that search engines have cached are outside our control.</p>
+
+      <h2>6. Subscriptions and payments</h2>
+      <ul>
+        <li><span class="bullet">•</span>MySipNotes has a free tier that includes up to 100 saved wines.</li>
+        <li><span class="bullet">•</span><strong>MySipNotes Premium</strong> is an optional paid subscription that unlocks additional features (currently the wine map, back label photos, and vintage weather). Features and limits may change over time.</li>
+        <li><span class="bullet">•</span>Subscriptions are billed through the Apple App Store or Google Play, and handled with RevenueCat. Price, billing period, and any free trial are shown before you subscribe.</li>
+        <li><span class="bullet">•</span>Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Manage or cancel in your App Store or Google Play account settings. Deleting the app or your MySipNotes account does <strong>not</strong> cancel your subscription.</li>
+        <li><span class="bullet">•</span>Refunds are handled by Apple or Google under their policies. We cannot issue them directly.</li>
+        <li><span class="bullet">•</span>If a free trial is offered, any unused portion ends when you buy a subscription.</li>
+        <li><span class="bullet">•</span>If you stop paying, you keep your wines and notes, but premium-only features stop working, and the free tier limit applies to adding new wines.</li>
+      </ul>
+
+      <h2>7. Alcohol and responsible use</h2>
+      <p>MySipNotes does not sell, deliver, or promote the sale of alcohol. Enjoy wine responsibly. Do not drink and drive. Nothing in the Service encourages drinking, and nothing in it is health, medical, or dietary advice.</p>
+
+      <h2>8. Acceptable use</h2>
+      <p>Do not:</p>
+      <ul>
+        <li><span class="bullet">•</span>reverse engineer, scrape, or interfere with the Service or its security;</li>
+        <li><span class="bullet">•</span>use automated means to access the Service, including scripts that call label scanning or other features outside the app;</li>
+        <li><span class="bullet">•</span>access another user's account or data;</li>
+        <li><span class="bullet">•</span>use the Service to violate any law;</li>
+        <li><span class="bullet">•</span>resell or sublicense the Service.</li>
+      </ul>
+
+      <h2>9. Our property</h2>
+      <p>The Service, including the app, design, logos, and software, belongs to us and our licensors and is protected by law. We grant you a personal, limited, non-exclusive, non-transferable, revocable license to use the app on devices you own or control, subject to these Terms and the rules of your app store. Apple's standard Licensed Application End User License Agreement also applies to the iOS app.</p>
+      <p>If you send us feedback or suggestions, we may use them without obligation to you.</p>
+
+      <h2>10. Privacy</h2>
+      <p>Our <a href="./privacy-policy.html">Privacy Policy</a> explains what we collect and how we use it, including analytics and crash reporting. By using the Service, you agree to it.</p>
+
+      <h2>11. Termination</h2>
+      <p>You can stop using the Service at any time and delete your account in the app.</p>
+      <p>We may suspend or end your access if you violate these Terms, if required by law, or if we discontinue the Service. If we end your access without cause, we will try to give you reasonable notice and a chance to export your data.</p>
+      <p>Sections 9, 12, 13, 14, 16, and 17 survive termination. Backups and logs may keep copies of data for a short time after deletion before they are purged.</p>
+
+      <h2>12. Disclaimers</h2>
+      <p class="caps">The Service is provided <strong>"as is" and "as available."</strong> To the fullest extent permitted by law, we disclaim all warranties, express or implied, including merchantability, fitness for a particular purpose, and non-infringement. We do not guarantee that the Service will be uninterrupted, error-free, or that your data will never be lost. <strong>Back up anything important</strong>, for example with the in-app export. We do not guarantee the accuracy of label scan results, weather data, or map locations.</p>
+
+      <h2>13. Limitation of liability</h2>
+      <p class="caps">To the fullest extent permitted by law, we are not liable for indirect, incidental, special, consequential, or punitive damages, or for lost profits, data, or goodwill, arising from your use of the Service. Our total liability for any claim relating to the Service is limited to the greater of (a) the amount you paid us in the 12 months before the claim or (b) US $50.</p>
+      <p>Some places do not allow these limits, so they may not fully apply to you.</p>
+
+      <h2>14. Disputes and governing law</h2>
+      <p>These Terms are governed by the laws of the State of Oregon, without regard to conflict-of-law rules. Courts located in Multnomah County, Oregon have exclusive jurisdiction, except where your local consumer law gives you the right to bring a claim in your home courts. Before filing a claim, please contact us at <a href="mailto:support@mysipnotes.com">support@mysipnotes.com</a> so we can try to resolve it informally.</p>
+
+      <h2>15. Changes</h2>
+      <p>We may update these Terms. If we make a material change, we will notify you in the app or by email before it takes effect. Continuing to use the Service after the effective date means you accept the new Terms. If you do not agree, stop using the Service and delete your account.</p>
+
+      <h2>16. General</h2>
+      <p>These Terms, together with the Privacy Policy, are the entire agreement between you and us about the Service. If a provision is found unenforceable, the rest stays in effect. Our not enforcing a provision is not a waiver. You may not transfer your rights under these Terms; we may transfer ours in connection with a merger, acquisition, or sale of assets. We may contact you electronically, including in the app or by email, and you agree that electronic notices satisfy any legal requirement that notices be in writing. We are not responsible for delays or failures caused by events beyond our reasonable control.</p>
+
+      <h2>17. Indemnification</h2>
+      <p>To the extent permitted by law, you agree to defend and indemnify us against claims, losses, and expenses (including reasonable attorneys' fees) arising from Your Content, your violation of these Terms, or your violation of another person's rights.</p>
+
+      <h2>18. Additional terms for the iOS app</h2>
+      <p>If you use the iOS app, the following also applies. These terms supplement, and do not replace, Apple's Licensed Application End User License Agreement.</p>
+      <ul>
+        <li><span class="bullet">•</span><strong>These Terms are between you and us only, not Apple.</strong> We, and not Apple, are solely responsible for the app and its content.</li>
+        <li><span class="bullet">•</span><strong>Apple has no support obligation.</strong> Apple is not responsible for providing any maintenance or support for the app.</li>
+        <li><span class="bullet">•</span><strong>Apple is not responsible for warranty.</strong> If the app fails to meet any applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any) of the app. To the maximum extent permitted by law, Apple has no other warranty obligation for the app.</li>
+        <li><span class="bullet">•</span><strong>Apple is not responsible for claims.</strong> We, not Apple, are responsible for addressing any claims relating to the app or your use of it, including product liability claims, claims that the app fails to meet legal or regulatory requirements, consumer protection or privacy claims, and claims that the app infringes a third party's intellectual property rights.</li>
+        <li><span class="bullet">•</span><strong>Third-party terms.</strong> You must follow any third-party terms that apply when you use the app, such as your wireless carrier's terms. You represent that you are not located in a country subject to a U.S. government embargo or designated as a "terrorist supporting" country, and that you are not on any U.S. government list of prohibited or restricted parties.</li>
+        <li><span class="bullet">•</span><strong>Apple is a third-party beneficiary.</strong> Apple and its subsidiaries are third-party beneficiaries of these Terms as they apply to the iOS app. Once you accept these Terms, Apple will have the right (and will be deemed to have accepted the right) to enforce them against you as a third-party beneficiary.</li>
+      </ul>
+
+      <h2>19. Contact</h2>
+      <p>Questions about these Terms:</p>
+      <p><strong>Email:</strong> <a href="mailto:support@mysipnotes.com">support@mysipnotes.com</a></p>
+      <p>NorthVine Consulting, LLC<br />4704 NE 22nd Ave<br />Portland, Oregon 97211</p>
+
+      <div class="divider"></div>
+      <p class="agreement">By using mysipnotes, you agree to these Terms of Service.</p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <svg width="26" height="26" viewBox="0 0 120 120" fill="none">
+            <defs>
+              <clipPath id="footc">
+                <path d="M43 27 C 38 50, 46 65, 60 67 C 74 65, 82 50, 77 27 Z"></path>
+              </clipPath>
+            </defs>
+            <path d="M28 40 Q60 51 92 29 L92 82 L28 82 Z" fill="#d5ac4e" clip-path="url(#footc)"></path>
+            <path d="M38 22 C 33 50, 42 70, 60 72 C 78 70, 87 50, 82 22" fill="none" stroke="#f3e7c4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path>
+            <path d="M60 72 V98" stroke="#f3e7c4" stroke-width="6" stroke-linecap="round"></path>
+            <path d="M44 100 H76" stroke="#f3e7c4" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+          <span class="footer-logo-text">mysip<span>notes</span></span>
+        </div>
+        <div class="footer-links">
+          <a href="https://mysipnotes.com">Home</a>
+          <a href="https://blog.mysipnotes.com">Blog</a>
+          <a href="./privacy-policy.html">Privacy</a>
+          <a href="./terms.html">Terms</a>
+        </div>
+        <div class="footer-copy">© 2026 mysipnotes · Made for the curious palate</div>
+      </div>
+    </footer>
+
+  </body>
+</html>

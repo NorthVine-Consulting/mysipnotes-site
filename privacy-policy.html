@@ -363,6 +363,7 @@
       <div class="nav-links">
         <a href="https://blog.mysipnotes.com">Blog</a>
         <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms</a>
       </div>
     </nav>
 
@@ -370,7 +371,7 @@
     <div class="hero">
       <div class="hero-inner">
         <h1>Privacy Policy</h1>
-        <p class="hero-date"><strong>Effective Date:</strong> June 14, 2026</p>
+        <p class="hero-date"><strong>Effective Date:</strong> December 19, 2026</p>
       </div>
     </div>
 
@@ -383,8 +384,8 @@
       </div>
 
       <h2>Who We Are</h2>
-      <p>mysipnotes is developed and operated by <strong>NorthVine Consulting</strong> ("Developer"). If you have questions about this policy or your data, contact us at:</p>
-      <p><strong>Email:</strong> <a href="mailto:support@northvineconsulting.com">support@northvineconsulting.com</a></p>
+      <p>mysipnotes is developed and operated by <strong>NorthVine Consulting, LLC</strong> ("Developer"). If you have questions about this policy or your data, contact us at:</p>
+      <p><strong>Email:</strong> <a href="mailto:support@mysipnotes.com">support@mysipnotes.com</a></p>
 
       <h2>Information We Collect</h2>
 
@@ -392,19 +393,19 @@
       <p>When you create an account, we collect:</p>
       <ul>
         <li><span class="bullet">•</span>Your <strong>email address</strong> and a securely hashed password (if you sign up with email/password), or</li>
-        <li><span class="bullet">•</span>Basic profile information from <strong>Google Sign-In</strong> (name, email address, profile photo) if you choose to sign in with Google.</li>
+        <li><span class="bullet">•</span>Basic profile information from <strong>Google Sign-In</strong> (name, email address, profile photo) if you choose to sign in with Google, or</li>
+        <li><span class="bullet">•</span>Basic profile information from <strong>Sign in with Apple</strong> (name and email address, which may be a private relay address if you choose to hide your email) if you choose to sign in with Apple.</li>
       </ul>
-      <p>This information is used to create and secure your account and is stored via <strong>Firebase Authentication</strong> (a Google service).</p>
+      <p>This information is used to create and secure your account and is stored via <strong>Firebase Authentication</strong> (a Google service). Sign in with Apple and Google Sign-In are operated by Apple and Google respectively, under their own privacy policies.</p>
 
       <h3>User Content</h3>
       <p>mysipnotes lets you create tasting notes and records about wine. This may include:</p>
       <ul>
         <li><span class="bullet">•</span>Wine names, ratings, tasting notes, and other details you enter</li>
         <li><span class="bullet">•</span><strong>Photos of wine labels</strong> that you take with your device's camera or select from your photo library</li>
-        <li><span class="bullet">•</span><strong>Voice notes / audio recordings</strong> you record within the app to capture tasting impressions</li>
         <li><span class="bullet">•</span><strong>Location data</strong> (precise or approximate) that you choose to attach to a tasting entry, to record where you tasted a wine</li>
       </ul>
-      <p>All of this content is stored in your account so it syncs across your devices and is associated with you. Photos and audio you create are stored using <strong>Firebase Cloud Storage</strong>, and your notes/metadata are stored in <strong>Firebase Firestore</strong> (both Google Cloud services).</p>
+      <p>All of this content is stored in your account so it syncs across your devices and is associated with you. Photos you take or select are stored using <strong>Firebase Cloud Storage</strong>, and your notes/metadata are stored in <strong>Firebase Firestore</strong> (both Google Cloud services).</p>
 
       <h3>Camera and Photo Library Access</h3>
       <p>The App requests access to your device's <strong>camera</strong> and <strong>photo library</strong> solely so you can photograph or select images of wine labels to attach to your tasting notes. We do not access your camera or photo library except when you actively choose to take or select a photo within the App.</p>
@@ -412,8 +413,14 @@
       <h3>Location Data</h3>
       <p>The App requests access to your device's <strong>precise and/or approximate location</strong> so you can optionally tag a tasting entry with the place where you tasted a wine. Location access is used only when you choose to attach a location to an entry, and you can deny or revoke this permission at any time in your device settings without affecting the rest of the App's functionality.</p>
 
-      <h3>Microphone / Audio Recordings</h3>
-      <p>The App requests access to your device's <strong>microphone</strong> so you can record voice notes describing your tasting impressions. Audio is only recorded when you actively start a recording within the App, and recordings are stored as part of your tasting notes as described above.</p>
+      <h3>Label Scanning</h3>
+      <p>When you scan a wine label, the photo is sent to <strong>Google Cloud Vision</strong>, which reads the text on the label so we can fill in wine details for you. Results may be incomplete or inaccurate. Google processes the image on our behalf to return the text and is not permitted to use it for its own purposes beyond providing the service, under Google Cloud's terms.</p>
+
+      <h3>Vintage Weather</h3>
+      <p>If you use the vintage weather feature, we send the wine's region of origin (as geographic coordinates) and vintage year to <strong>Open-Meteo</strong>, a weather data provider, to retrieve historical weather for that place and year. We do not send your name, email, or account details to Open-Meteo.</p>
+
+      <h3>Sharing a Wine</h3>
+      <p>You can choose to share a wine by link. When you do, we create a <strong>public web page</strong> (on share.mysipnotes.com) containing a snapshot of that wine, which may include the details, photos, and notes you chose to share. <strong>Anyone who has the link can view that page, and it is not protected by a login.</strong> Do not share content you want to keep private. Shared pages are only created when you choose to share. Deleting your account also deletes the share pages you created. If someone has already added a shared wine to their own collection, that copy belongs to their account and is not affected. Copies that others have already viewed, saved, or that search engines have already cached are outside our control.</p>
 
       <h3>Subscription and Purchase Information</h3>
       <p>mysipnotes offers optional premium subscriptions, processed through:</p>
@@ -428,15 +435,16 @@
       <p>We may automatically collect limited technical information necessary to operate the App, such as:</p>
       <ul>
         <li><span class="bullet">•</span>Device identifiers used by Firebase Authentication and RevenueCat to associate your account/purchases with your device</li>
-        <li><span class="bullet">•</span>Basic diagnostic information (e.g., crash logs), if applicable</li>
+        <li><span class="bullet">•</span>Usage information, such as which features you use and how the App performs, collected through <strong>Firebase Analytics</strong></li>
+        <li><span class="bullet">•</span>Diagnostic information, such as crash logs and device and operating system details, collected through <strong>Firebase Crashlytics</strong></li>
       </ul>
-      <p>We do not currently use third-party advertising or analytics SDKs.</p>
+      <p>Firebase Analytics and Crashlytics are Google services. We use this information to understand how the App is used, fix problems, and improve it. <strong>We do not use third-party advertising SDKs</strong>, and we do not use analytics data to show you ads or build advertising profiles.</p>
 
       <h2>How We Use Your Information</h2>
       <p>We use the information described above to:</p>
       <ul>
         <li><span class="bullet">•</span>Create and maintain your account</li>
-        <li><span class="bullet">•</span>Store, sync, and display your tasting notes, photos, voice notes, and location tags across your devices</li>
+        <li><span class="bullet">•</span>Store, sync, and display your tasting notes, photos, and location tags across your devices</li>
         <li><span class="bullet">•</span>Provide, maintain, and improve the App's features</li>
         <li><span class="bullet">•</span>Process and manage subscriptions and premium entitlements</li>
         <li><span class="bullet">•</span>Communicate with you about your account (e.g., security or service notices)</li>
@@ -448,7 +456,7 @@
       </div>
 
       <h2>How We Share Your Information</h2>
-      <p>We only share information with the service providers that help us operate the App, and only as necessary to provide our services:</p>
+      <p>Apart from wine pages you choose to share publicly, we only share information with the service providers that help us operate the App, and only as necessary to provide our services:</p>
 
       <div class="table-wrap">
         <table>
@@ -463,7 +471,22 @@
             <tr>
               <td><strong>Google Firebase</strong></td>
               <td>Account management, data storage and sync</td>
-              <td>Email, account ID, tasting notes, photos, audio recordings, location tags</td>
+              <td>Email, account ID, tasting notes, photos, location tags</td>
+            </tr>
+            <tr>
+              <td><strong>Google Cloud Vision</strong></td>
+              <td>Reading text from wine label photos</td>
+              <td>Label photos you choose to scan</td>
+            </tr>
+            <tr>
+              <td><strong>Open-Meteo</strong></td>
+              <td>Historical vintage weather</td>
+              <td>Wine region coordinates and vintage year</td>
+            </tr>
+            <tr>
+              <td><strong>Google Firebase Analytics and Crashlytics</strong></td>
+              <td>Understanding App usage and fixing crashes</td>
+              <td>Usage events, device and app information, crash logs</td>
             </tr>
             <tr>
               <td><strong>RevenueCat</strong></td>
@@ -472,8 +495,8 @@
             </tr>
             <tr>
               <td><strong>Apple App Store / Google Play</strong></td>
-              <td>Payment processing for subscriptions</td>
-              <td>Purchase transaction data</td>
+              <td>Payment processing for subscriptions; Sign in with Apple</td>
+              <td>Purchase transaction data; Apple sign-in identifiers</td>
             </tr>
           </tbody>
         </table>
@@ -484,12 +507,13 @@
         <li><span class="bullet">•</span><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
         <li><span class="bullet">•</span><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy Policy</a></li>
         <li><span class="bullet">•</span><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
+        <li><span class="bullet">•</span><a href="https://open-meteo.com/en/terms#privacy" target="_blank" rel="noopener">Open-Meteo Privacy Policy</a></li>
       </ul>
       <p>We may also disclose information if required to do so by law, or to protect the rights, property, or safety of us, our users, or others.</p>
       <p>We do not share your information with third parties for their own marketing purposes.</p>
 
       <h2>Data Retention</h2>
-      <p>We retain your account information and user content for as long as your account is active, or as needed to provide you the App's services. If you delete your account (or request deletion, see "Your Rights and Choices"), we will delete or anonymize your personal data within a reasonable timeframe, except where we are required to retain certain records (e.g., transaction records) for legal or accounting purposes.</p>
+      <p>We retain your account information and user content for as long as your account is active, or as needed to provide you the App's services. If you delete your account (or request deletion, see "Your Rights and Choices"), we will delete or anonymize your personal data, including any share pages you created, within a reasonable timeframe, except where we are required to retain certain records (e.g., transaction records) for legal or accounting purposes.</p>
 
       <h2>Your Rights and Choices</h2>
       <p>Depending on your location, you may have the right to:</p>
@@ -498,7 +522,7 @@
         <li><span class="bullet">•</span><strong>Correct</strong> inaccurate data</li>
         <li><span class="bullet">•</span><strong>Delete</strong> your account and associated data</li>
         <li><span class="bullet">•</span><strong>Export</strong> your data in a portable format</li>
-        <li><span class="bullet">•</span><strong>Withdraw consent</strong> for optional permissions (camera, photo library, location, microphone) at any time via your device's settings</li>
+        <li><span class="bullet">•</span><strong>Withdraw consent</strong> for optional permissions (camera, photo library, location) at any time via your device's settings</li>
       </ul>
       <p>To exercise any of these rights, contact us at the email address in "Who We Are". We will respond within a reasonable timeframe and in accordance with applicable law.</p>
 
@@ -506,13 +530,13 @@
       <p>We do not sell or share personal information as defined under the CCPA/CPRA. California residents have the right to request access to, deletion of, or correction of their personal information, and the right to non-discrimination for exercising these rights.</p>
 
       <h3>European Economic Area / UK Residents (GDPR)</h3>
-      <p>If you are located in the EEA or UK, our legal bases for processing your information are: performance of a contract (providing the App's core features), consent (for optional permissions like camera, location, and microphone), and legitimate interests (maintaining and securing the App). You have the rights described above, as well as the right to lodge a complaint with your local data protection authority.</p>
+      <p>If you are located in the EEA or UK, our legal bases for processing your information are: performance of a contract (providing the App's core features), consent (for optional permissions like camera, photo library, and location), and legitimate interests (maintaining and securing the App). You have the rights described above, as well as the right to lodge a complaint with your local data protection authority.</p>
 
       <h2>Data Security</h2>
       <p>We use industry-standard measures to protect your information, including encryption in transit (HTTPS/TLS) and access controls provided by Firebase. However, no method of electronic storage or transmission is 100% secure, and we cannot guarantee absolute security.</p>
 
       <h2>Children's Privacy</h2>
-      <p>mysipnotes is not directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children. mysipnotes is also a wine-related app intended for users of legal drinking age in their jurisdiction. If you believe a child has provided us with personal information, please contact us so we can delete it.</p>
+      <p>mysipnotes is a wine-related app intended only for users who are at least <strong>21 years old</strong> (or the legal drinking age where they live, if higher). It is not directed to children, and we do not knowingly collect personal information from anyone under 21. If you believe someone under 21 has provided us with personal information, please contact us so we can delete it.</p>
 
       <h2>International Data Transfers</h2>
       <p>Your information may be stored and processed in the United States or other countries where our service providers (such as Google Firebase) operate. These countries may have data protection laws different from those in your country of residence. By using the App, you consent to this transfer, storage, and processing.</p>
@@ -522,7 +546,7 @@
 
       <h2>Contact Us</h2>
       <p>If you have any questions about this Privacy Policy or how your data is handled, please contact us at:</p>
-      <p><strong>Email:</strong> <a href="mailto:support@northvineconsulting.com">support@northvineconsulting.com</a></p>
+      <p><strong>Email:</strong> <a href="mailto:support@mysipnotes.com">support@mysipnotes.com</a></p>
 
       <div class="divider"></div>
       <p class="agreement">By using mysipnotes, you agree to this Privacy Policy.</p>
@@ -549,6 +573,7 @@
           <a href="https://mysipnotes.com">Home</a>
           <a href="https://blog.mysipnotes.com">Blog</a>
           <a href="./privacy-policy.html">Privacy</a>
+          <a href="./terms.html">Terms</a>
         </div>
         <div class="footer-copy">© 2026 mysipnotes · Made for the curious palate</div>
       </div>
